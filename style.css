@@ -1,0 +1,484 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+
+.poppins-thin {
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.poppins-extralight {
+  font-family: "Poppins", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.poppins-light {
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.poppins-regular {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.poppins-medium {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.poppins-semibold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.poppins-bold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.poppins-extrabold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+}
+
+.poppins-black {
+  font-family: "Poppins", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+.poppins-thin-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  font-style: italic;
+}
+
+.poppins-extralight-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 200;
+  font-style: italic;
+}
+
+.poppins-light-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.poppins-regular-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.poppins-medium-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.poppins-semibold-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.poppins-bold-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.poppins-extrabold-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 800;
+  font-style: italic;
+}
+
+.poppins-black-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 900;
+  font-style: italic;
+}
+
+/* Font Styles Ended */
+
+.container {
+    width: 90%;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+/* Shared Styles Ended */
+
+
+.navbar-container {
+    width: 100%;
+    display: flex;
+    justify-content:space-between;
+    margin-top: 50px;
+}
+.logo {
+    font-size: 1.5rem;
+}
+.navbar-menus > ul {
+    display: flex;
+}
+
+.navbar-menus > ul li {
+    list-style: none;
+    margin-right: 34px;
+}
+
+.navbar-menus > ul li a {
+    text-decoration: none;
+    font-size: 1rem;
+    color: #3a3a3a;
+}
+
+/* NavBar Styles Ends */
+
+.hero-container {
+    width: 100%;
+    display: flex;
+    margin-top: 5.1rem;
+    justify-content: space-between;
+    align-items: center;
+}
+.hero-contents {
+    width: 50%;
+}
+.hero-content-title {
+    font-size: 3.1rem;
+    color: #3a3a3a;
+    line-height: 4.1rem;
+    margin-bottom: 1rem;
+}
+
+.hero-content-description {
+    font-size: 1rem;
+    color: #3a3a3a;
+    margin-bottom: 1rem;
+}
+
+.hero-button {
+    background-color: rgba(224, 44, 109, 1);
+    color: white;
+    padding: 10px 24px;
+    border-radius: 25px;
+    border: none;
+}
+
+.hero-image {
+    width: 50%;
+    background-image: url('images/circle-design.svg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    justify-content:center;
+    align-items: center;
+    display: flex;
+    
+   
+}
+
+.hero-image img {
+    width: 440px;
+}
+
+/* Hero Styls Ends */
+
+.company-logo {
+  width: 100%;
+  display: flex;
+  border-top: 1px solid lightgray;
+  border-bottom: 1px solid lightgray;
+  justify-content: space-evenly;
+  margin-top: 4.1rem;
+  padding: 10px;
+}
+
+.company-mobile {
+  display: none;
+}
+
+/* Company Logo Ends */
+
+.card-section {
+  width: 100%;
+  margin-top: 5rem;
+  text-align: center;
+}
+.card-section-title{
+  font-size: 2rem;
+  color: #3a3a3a;
+  margin-bottom: 3rem;
+}
+
+.cards-containers {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  row-gap: 30px;
+  padding: 15px;
+}
+
+.card {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+  width: 100%;
+  max-width: 329px;
+  height: 476px;
+}
+
+.card-title {
+  margin-top: 1rem;
+  font-size: 1.9rem;
+  color: #3a3a3a;
+  text-align: left;
+}
+.card-price {
+  margin-top: 1rem;
+  font-size: 1.5rem;
+  color: #3a3a3a;
+  text-align: left;
+}
+
+.card-ratings {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.card-description {
+  font-size: 0.9rem;
+  line-height: 1.2rem;
+  text-align: left;
+  padding-right: 80px;
+}
+.icon-conainer {
+  gap: 5px;
+}
+.card-icons {
+  width: 1rem;
+  height: 1rem;
+}
+
+.section-button {
+  text-align: right;
+  margin-top: 50px;
+  margin-bottom: 80px;
+  padding-right: 100px;
+
+}
+.see-more-button {
+    color: rgba(224, 44, 109, 0.87);
+    border: none;
+    background-color: transparent;
+
+}
+
+/* Cards Section Ends */
+
+.featured-product-section {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  margin-bottom: 5rem;
+  justify-content: center;
+  gap: 100px;
+
+}
+
+.featured-product-image {
+  width: 404px;
+  height: 270px;
+}
+
+.featured-product-contents {
+  width: 610px;
+  height: 224px;
+}
+
+.featured-product-title {
+  font-size: 2.1rem;
+  color: rgba(10, 8, 38, 1);
+  margin-bottom: 1.5rem;
+
+}
+
+.featured-product-button {
+  padding: 12px 20px;
+  background-color: rgba(224, 44, 109, 1);
+  color: white;
+  border: none;
+  margin-top: 1rem;
+}
+.featured-product-description {
+  color: rgba(108, 108, 108, 1);
+  line-height: 2rem;
+}
+
+/* Featured Section Ends */
+
+.footer-container {
+  background-color: rgba(10, 8, 38, 1);
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  height: 211px;
+}
+
+.footer-title {
+  color: white;
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+ 
+}
+.footer-subtext {
+   color: white;
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+}
+.footer-copyright {
+  color: white;
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+}
+.footer-icons {
+  margin-bottom: 5rem;
+}
+.footer-icons > ul {
+  display: flex;
+  
+}
+
+.footer-icons > ul > li {
+  margin-right: 15px;
+  list-style: none;
+}
+
+
+/* Mobile Responsive */
+
+
+@media screen and (max-width: 576px){
+
+    .navbar-container, .navbar-menus > ul {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .navbar-menus > ul li {
+        list-style: none;
+        margin-bottom: 10px;
+    }
+
+    .hero-container {
+            flex-direction: column-reverse;
+            justify-content: space-between;
+            align-items: center;
+    }
+    .hero-contents {
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        margin-top: 1rem;
+    }
+    .hero-image {
+    width: 100%;
+    height: auto;
+    background-image: url('images/circle-design.svg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    justify-content:center;
+    align-items: center;
+    aspect-ratio: 1;
+    
+   
+  }
+
+  .hero-image img {
+    width: 202px;
+    height: 190px;
+}
+
+/* Hero Ends */
+
+.company-logo {
+  display: none;
+ 
+}
+
+.company-mobile {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 4rem;
+  gap: 10px;
+  align-items: center;
+}
+
+/* Company Logo ends */
+
+.cards-containers {
+  grid-template-columns: repeat(1, 1fr);
+}
+
+
+.section-button {
+  margin-top: 20px;
+  padding: 0;
+  text-align: center;
+}
+
+.card-section {
+  width: 100%;
+  margin-top: 5rem;
+}
+
+.see-more-button {
+  font-size: 1.5rem;
+}
+
+/* Cards Section Ends */
+
+.featured-product-section {
+
+  flex-direction: column-reverse;
+  gap: 20px;
+}
+
+.featured-product-image {
+  width: 100%;
+  height: auto;
+}
+
+.featured-product-image > img {
+  width: 100%;
+}
+
+.featured-product-contents {
+  width: 100%;
+  height: auto;
+}
+
+}
